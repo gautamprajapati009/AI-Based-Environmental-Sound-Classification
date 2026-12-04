@@ -60,7 +60,7 @@ and uses a trained CNN model to predict the sound category.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/YOUR_USERNAME/AI-Based-Environmental-Sound-Classification.git
 ```
 
 Move into the project directory:
@@ -104,14 +104,3 @@ Download and extract the dataset into:
 dataset/ESC-50/
 ```
 
-## Future Improvements
-
-- MFCC and Log-Mel model comparison
-- Raw waveform classification using 1D CNN
-- Real-time microphone recognition
-- Model performance optimization
-- Improved classification accuracy
-
-## Author
-
-Developed as a Deep Learning project.
