@@ -60,7 +60,7 @@ and uses a trained CNN model to predict the sound category.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Based-Environmental-Sound-Classification.git
+git clone https://github.com/gautamprajapati009/AI-Based-Environmental-Sound-Classification.git
 ```
 
 Move into the project directory:
